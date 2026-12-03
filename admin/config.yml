@@ -11,8 +11,8 @@ backend:
   commit_messages:
     update: "Website update: {{collection}}"
 
-site_url: https://phri.netlify.app
-display_url: https://phri.netlify.app
+site_url: https://phri-website.netlify.app
+display_url: https://phri-website.netlify.app
 logo_url: ""
 
 # Uploaded photos and PDFs are saved here
