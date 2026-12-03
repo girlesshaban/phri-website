@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "value": "39%",
+      "text": "of all deaths in Tanzania are now caused by non-communicable diseases, close to four in every ten.",
+      "source": "Ministry of Health, NCD Week, November 2026",
+      "link": "https://www.therespondents.co.tz/2026/11/tanzania-steps-up-ncd-fight-as.html"
+    },
+    {
+      "value": "23.1%",
+      "text": "of adults aged 18–69 have raised blood pressure, rising from 12.6% at ages 18–30 to 46.4% at ages 46–69.",
+      "source": "National STEPS survey, 2023",
+      "link": "https://cdn.who.int/media/docs/default-source/2021-dha-docs/2023-steps-country-report-united-republic-of-tanzania.pdf"
+    },
+    {
+      "value": "2.9 million",
+      "text": "adults aged 20–79 were living with diabetes in 2024, and about 60% of them did not know it.",
+      "source": "IDF Diabetes Atlas, 2024",
+      "link": "https://diabetesatlas.org/data-by-location/country/united-republic-of-tanzania/"
+    },
+    {
+      "value": "36 million",
+      "text": "people, more than half the population, needed treatment for at least one NTD in 2023, even as needs fall fast.",
+      "source": "Ministry of Health NTD Programme, 2023",
+      "link": "https://www.nature.com/articles/d44148-025-00367-z"
+    }
+  ]
+}

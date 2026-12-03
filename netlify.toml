@@ -1,0 +1,16 @@
+# Netlify settings for the PHRI website.
+# The site is plain HTML, so there is no build step: Netlify publishes the folder as it is.
+[build]
+  publish = "."
+
+# Keep the admin page out of search engines.
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+# Always fetch fresh content so new posts show immediately.
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "no-cache"

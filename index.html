@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Health Research Innovators</title>
+<meta name="description" content="Public Health Research Innovators (PHRI) is a registered Tanzanian NGO based in Mwanza, using implementation science to tackle non-communicable and neglected tropical diseases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, but credible: a research NGO speaking to funders, government and communities
+   IDEA a field survey map and results chain from a Tanzanian health programme report
+   PICTURE a drawn map of Tanzania: lakes, Mwanza HQ, indicative NTD zones, STH stipple nationwide
+   COLOUR lake blue #0b3954 fields, savanna gold #f2b134 support, coral #e5533d accent, white ground
+   TYPE Archivo 800 display + Source Sans 3 text
+   LAYOUT hero: title and figures left, map large right; phone: title, map, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08202f);--ink:light-dark(#10222e,#e8f0f4);--mute:light-dark(#4a5c68,#a9bcc7);--lake:#0b3954;--lake2:light-dark(#e6eff4,#0e2c3e);--gold:#f2b134;--coral:#e5533d;--line:light-dark(#d5e0e6,#1f4357);--card:light-dark(#f4f8fa,#0c2a3b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}h3{font-size:21px;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:19px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:6px;font-weight:700;text-decoration:none;font-family:Archivo,sans-serif}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:var(--lake);color:#fff;border-bottom:1px solid #ffffff22}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Archivo,sans-serif;font-weight:800;font-size:19px;flex:none}
+.logo svg{width:34px;height:34px}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:5px;font-weight:600;font-size:16px;color:#d9e8f0}
+.links a:hover{background:#ffffff18;color:#fff}
+.links a.pbtn{background:var(--gold);color:#10222e;font-weight:700;margin-left:6px}
+.links a.pbtn:hover{background:#ffc552;color:#10222e}
+@media(max-width:860px){.nav .wrap{flex-wrap:wrap;gap:0;padding-block:8px}.links{margin-left:0;width:100%;margin-inline:-12px}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="PHRI home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#f2b134"/><path d="M20 8v24M8 20h24" stroke="#0b3954" stroke-width="5" stroke-linecap="round"/><circle cx="20" cy="20" r="5" fill="#e5533d"/></svg>
+      <span>PHRI</span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#why">About</a><a href="#focus">Focus</a><a href="#approach">Approach</a><a href="#projects">Projects</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#careers">Careers</a><a href="#contact">Contact</a><a href="#partner" class="pbtn">Partner with us</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--lake);color:#fff;padding-top:clamp(32px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,66px);font-weight:800;margin-bottom:20px}
+.hero h1 span{display:block;color:var(--gold)}
+.hero .lede{color:#cfe0ea;font-size:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 30px}
+.b1{background:var(--gold);color:#10222e}.b2{border:2px solid #ffffff66;color:#fff}
+.b1:hover{background:#ffc552}.b2:hover{border-color:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#ffffff26;border:1px solid #ffffff26;border-radius:8px;overflow:hidden}
+.facts div{background:var(--lake);padding:14px 16px}
+.facts b{display:block;font-family:Archivo,sans-serif;font-size:24px;color:#fff;white-space:nowrap}
+.facts small{color:#b9d0dd;font-size:14px;line-height:1.35;display:block}
+.mapbox{position:relative}
+.mapbox svg{width:100%;height:auto;display:block;max-height:640px}
+.key{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:#d9e8f0;margin-top:6px}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.key i{width:13px;height:13px;border-radius:50%;display:inline-block;flex:none}
+.note{font-size:13px;color:#9fbccb;margin-top:8px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mapbox{order:2}.hero .txt2{order:3}}
+@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero band" id="top">
+  <div class="wrap">
+    <div class="txt1">
+      <h1>Public Health Research Innovators <span>Evidence that reaches people</span></h1>
+      <p class="lede">PHRI is a registered Tanzanian NGO based in Mwanza and working nationwide. We use implementation science to close the gap between what research shows and what communities actually receive, for non-communicable and neglected tropical diseases.</p>
+      <div class="cta"><a class="btn b1" href="#partner">Work with us</a><a class="btn b2" href="#approach">See how we work</a></div>
+      <div class="facts txt2">
+        <div><b>Mwanza</b><small>Headquarters on Lake Victoria</small></div>
+        <div><b>2 burdens</b><small>NCDs and neglected tropical diseases</small></div>
+        <div><b>MEAL</b><small>Monitor, evaluate, account, learn</small></div>
+      </div>
+    </div>
+    <figure class="mapbox" style="margin:0">
+      <svg id="map" viewBox="0 0 580 570" role="img" aria-label="Map of Tanzania showing PHRI headquarters in Mwanza and indicative areas for five neglected tropical diseases"></svg>
+      <div class="key">
+        <span><i style="background:#e5533d"></i>Mwanza HQ</span>
+        <span><i style="background:#5fc4e8"></i>Schistosomiasis</span>
+        <span><i style="background:#f2b134"></i>Lymphatic filariasis</span>
+        <span><i style="background:#c792ea"></i>Trachoma</span>
+        <span><i style="background:#7fd98b"></i>Onchocerciasis</span>
+        <span><i style="background:#ffffff;opacity:.55"></i>Soil-transmitted helminths (widespread)</span>
+      </div>
+      <figcaption class="note">Indicative illustration of where each disease is commonly reported; not survey data or to scale.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,64px)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+.stat b{font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,46px);font-weight:800;color:var(--coral);line-height:1;display:block;margin-bottom:8px;white-space:nowrap}
+.stat p{margin:0;font-size:16px}
+.stat small{display:block;color:var(--mute);font-size:13px;margin-top:8px}
+.src{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:860px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="why band" id="why">
+  <div class="wrap">
+    <div>
+      <h2>Tanzania carries two disease burdens at once</h2>
+      <p class="lede" style="margin-top:18px">Infectious diseases linked to poverty have not gone away, while chronic diseases driven by changing diets, urban living and an ageing population are rising fast.</p>
+      <p>There is real progress to protect: by 2024, 39.4 million fewer people needed NTD treatment than in 2021, and most areas once at risk of lymphatic filariasis and trachoma no longer need mass drug administration. Meanwhile most people with diabetes or high blood pressure are still undiagnosed.</p>
+      <p>Health systems built for one problem are now asked to handle both. Proven interventions exist for most of these conditions. What is often missing is evidence on how to deliver them well, at scale, in real Tanzanian settings. That is the gap PHRI works in.</p>
+    </div>
+    <div>
+      <div class="stats" id="stats">
+        <div class="stat"><b>39%</b><p>of all deaths in Tanzania are now caused by non-communicable diseases, close to four in every ten.</p><small>Ministry of Health, NCD Week, November 2026</small></div>
+        <div class="stat"><b>23.1%</b><p>of adults aged 18–69 have raised blood pressure, rising from 12.6% at ages 18–30 to 46.4% at ages 46–69.</p><small>National STEPS survey, 2023</small></div>
+        <div class="stat"><b>2.9 million</b><p>adults aged 20–79 were living with diabetes in 2024, and about 60% of them did not know it.</p><small>IDF Diabetes Atlas, 2024</small></div>
+        <div class="stat"><b>36 million</b><p>people, more than half the population, needed treatment for at least one NTD in 2023, even as needs fall fast.</p><small>Ministry of Health NTD Programme, 2023</small></div>
+      </div>
+      <p class="src" id="statsrc">Sources: <a href="https://www.therespondents.co.tz/2026/11/tanzania-steps-up-ncd-fight-as.html">NCD Week 2026 statement</a> · <a href="https://cdn.who.int/media/docs/default-source/2021-dha-docs/2023-steps-country-report-united-republic-of-tanzania.pdf">WHO/MoH STEPS country report 2023</a> · <a href="https://www.ajol.info/index.php/thrb/article/view/322799">Hypertension burden, Tanzania J Health Res</a> · <a href="https://diabetesatlas.org/data-by-location/country/united-republic-of-tanzania/">IDF Diabetes Atlas</a> · <a href="https://www.nature.com/articles/d44148-025-00367-z">Nature Africa on NTD gains</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.focus{background:var(--lake2)}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.fcard{background:var(--bg);border-radius:10px;padding:clamp(22px,3vw,34px);border:1px solid var(--line)}
+.fcard h3{font-size:26px;margin-bottom:12px}
+.tag{display:inline-block;font-weight:700;font-size:14px;padding:4px 10px;border-radius:4px;margin-bottom:14px}
+.ncd .tag{background:#e5533d22;color:var(--coral)}.ntd .tag{background:#f2b13433;color:light-dark(#8a5a00,#f2b134)}
+.dl{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.dl li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:12px;align-items:start;border-top:1px solid var(--line);padding-top:10px}
+.dl i{width:14px;height:14px;border-radius:50%;margin-top:6px}
+.dl b{display:block}.dl span{color:var(--mute);font-size:16px}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="focus band" id="focus">
+  <div class="wrap">
+    <h2>Our focus areas</h2>
+    <p class="lede" style="margin-top:14px">We concentrate on two groups of disease where better delivery evidence can change outcomes for millions of Tanzanians.</p>
+    <div class="fgrid">
+      <article class="fcard ncd">
+        <span class="tag">Non-communicable diseases</span>
+        <h3>Chronic disease in a changing Tanzania</h3>
+        <p>As the country goes through demographic and nutritional transitions, conditions such as hypertension, diabetes, heart disease, cancers and chronic respiratory illness are becoming leading causes of illness and death.</p>
+        <ul class="dl">
+          <li><i style="background:var(--coral)"></i><div><b>Prevention and early detection</b><span>Community screening, risk awareness and healthy-living communication.</span></div></li>
+          <li><i style="background:var(--coral)"></i><div><b>Care close to home</b><span>Testing models that bring diagnosis and follow-up into primary care.</span></div></li>
+          <li><i style="background:var(--coral)"></i><div><b>Evidence for planners</b><span>Data that helps councils and the Ministry prioritise NCD resources.</span></div></li>
+        </ul>
+      </article>
+      <article class="fcard ntd">
+        <span class="tag">Neglected tropical diseases</span>
+        <h3>The five NTDs endemic to Tanzania</h3>
+        <p>These diseases of poverty disable, disfigure and blind. Tanzania has made strong progress through mass drug administration, and the task now is to sustain the gains and reach the last mile.</p>
+        <ul class="dl">
+          <li><i style="background:#2aa7d6"></i><div><b>Schistosomiasis</b><span>Water-borne; heavy around Lake Victoria.</span></div></li>
+          <li><i style="background:#f2b134"></i><div><b>Lymphatic filariasis</b><span>Mosquito-borne; causes lifelong swelling and disability.</span></div></li>
+          <li><i style="background:#a46bd6"></i><div><b>Trachoma</b><span>The leading infectious cause of blindness.</span></div></li>
+          <li><i style="background:#3fb556"></i><div><b>Onchocerciasis</b><span>River blindness, spread by blackflies near fast rivers.</span></div></li>
+          <li><i style="background:#8a9aa4"></i><div><b>Soil-transmitted helminths</b><span>Intestinal worms affecting child growth and learning.</span></div></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+.pillar{border-top:6px solid var(--c);background:var(--card);border-radius:0 0 8px 8px;padding:22px 20px;display:flex;flex-direction:column;gap:14px}
+.pillar h3{font-size:22px}
+.pillar .n{font-family:Archivo,sans-serif;font-weight:800;color:var(--c);font-size:15px}
+.obj{border-top:1px solid var(--line);padding-top:12px}
+.obj b{display:block;font-size:17px;margin-bottom:4px}
+.obj p{margin:0;font-size:16px;color:var(--mute)}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pillars">
+  <div class="wrap">
+    <h2>Eight objectives, four working pillars</h2>
+    <p class="lede" style="margin-top:14px">Every PHRI activity serves one of eight objectives. We group them into four pillars so partners can see where their support fits.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<style>
+.approach{background:var(--lake);color:#fff}
+.approach .lede{color:#cfe0ea}
+.chain{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;counter-reset:s}
+.chain li{position:relative;padding:0 14px 0 0}
+.chain .dot{width:46px;height:46px;border-radius:50%;background:var(--gold);color:#10222e;display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:800;font-size:18px;position:relative;z-index:1}
+.chain li::before{content:"";position:absolute;left:46px;right:0;top:22px;height:3px;background:#ffffff40}
+.chain li:last-child::before{display:none}
+.chain li:last-child .dot{background:var(--coral);color:#fff}
+.chain b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin:14px 0 6px}
+.chain p{font-size:16px;color:#cfe0ea;margin:0}
+@media(max-width:900px){.chain{grid-template-columns:minmax(0,1fr);gap:22px}.chain li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;padding:0}.chain li::before{left:22px;top:46px;bottom:-22px;right:auto;width:3px;height:auto}.chain b{margin-top:8px}}
+</style>
+<section class="approach band" id="approach">
+  <div class="wrap">
+    <h2>Implementation science, from question to policy</h2>
+    <p class="lede" style="margin-top:14px;max-width:72ch">Implementation science asks not only "does this work?" but "how do we make it work here, for these people, with these resources?" Each project follows the same results chain, so every step can be measured and every lesson can be traced back to its evidence.</p>
+    <ol class="chain">
+      <li><span class="dot">1</span><div><b>Find the gap</b><p>Operational research shows where proven interventions are not reaching people, and why.</p></div></li>
+      <li><span class="dot">2</span><div><b>Co-design</b><p>We shape the solution with communities, health workers and council health teams.</p></div></li>
+      <li><span class="dot">3</span><div><b>Deliver</b><p>Outreach, communication and training put the intervention into real settings.</p></div></li>
+      <li><span class="dot">4</span><div><b>Measure</b><p>Our MEAL system tracks reach, quality, fidelity and outcomes as we go.</p></div></li>
+      <li><span class="dot">5</span><div><b>Adapt</b><p>Findings feed straight back into delivery, so programmes improve during the project.</p></div></li>
+      <li><span class="dot">6</span><div><b>Inform policy</b><p>Evidence is packaged for decision-makers so what works can be scaled.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.meal .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center}
+.cyc svg{width:100%;height:auto;max-width:480px;display:block;margin:0 auto}
+.mlist{display:grid;gap:14px;margin-top:22px}
+.m{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start}
+.m span{width:52px;height:52px;border-radius:8px;display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:800;font-size:24px;color:#fff}
+.m b{display:block;font-size:18px}.m p{margin:2px 0 0;font-size:16px;color:var(--mute)}
+@media(max-width:860px){.meal .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="meal band" id="meal">
+  <div class="wrap">
+    <div class="cyc"><svg id="cycle" viewBox="0 0 400 400" role="img" aria-label="MEAL cycle: monitor, evaluate, account, learn, then back to monitor"></svg></div>
+    <div>
+      <h2>MEAL is built into every project</h2>
+      <p class="lede" style="margin-top:14px">Monitoring, evaluation, accountability and learning are not a reporting add-on at PHRI. They are how we steer.</p>
+      <div class="mlist">
+        <div class="m"><span style="background:#0b3954">M</span><div><b>Monitor</b><p>Routine indicators on reach, coverage and quality, reviewed against targets in a clear results framework.</p></div></div>
+        <div class="m"><span style="background:#2a7fa8">E</span><div><b>Evaluate</b><p>Baseline, midline and endline studies, process evaluation and cost analysis to judge what changed and why.</p></div></div>
+        <div class="m"><span style="background:#d89412">A</span><div><b>Account</b><p>Feedback channels for communities, transparent reporting to funders and government, and responsible use of data.</p></div></div>
+        <div class="m"><span style="background:#e5533d">L</span><div><b>Learn</b><p>Pause-and-reflect sessions, learning briefs and publications so lessons shape the next decision.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sechead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.sechead .lede{margin:12px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button,.more{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px "Source Sans 3",sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--lake);border-color:var(--lake);color:#fff}
+.chips button:focus-visible,.more:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prj{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.pc .ph{aspect-ratio:16/9;background:var(--lake);position:relative;overflow:hidden}
+.pc .ph img,.nc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.none{background:repeating-linear-gradient(135deg,#0b3954 0 14px,#0e4466 14px 28px)}
+.ph.none::after{content:"PHRI";position:absolute;right:16px;bottom:10px;font:800 28px Archivo,sans-serif;color:#ffffff30}
+.st{position:absolute;left:14px;top:14px;padding:4px 10px;border-radius:4px;font-weight:700;font-size:14px;background:var(--gold);color:#10222e}
+.st.done{background:#fff;color:#0b3954}
+.pc .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc h3{font-size:20px}
+.res{border-left:3px solid var(--coral);padding-left:12px;font-size:16px}
+.pc p,.nc p{margin:0;font-size:16px}
+.lk{font-weight:700;color:var(--coral);text-underline-offset:3px;margin-top:auto}
+.blank{border:2px dashed var(--line);border-radius:10px;padding:24px;color:var(--mute);font-size:16px}
+.blank b{color:var(--ink);display:block;font-size:18px;margin-bottom:4px}
+</style>
+<section class="band" id="projects" style="background:var(--lake2)">
+  <div class="wrap">
+    <div class="sechead">
+      <div><h2>Our projects</h2><p class="lede">Research and programmes PHRI is running now, and what completed work achieved.</p></div>
+      <div class="chips" id="pf" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="prj" id="plist"></div>
+  </div>
+</section>
+
+<style>
+.nws{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.nc{border-radius:10px;overflow:hidden;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column}
+.nc .ph{aspect-ratio:4/3;background:var(--lake2)}
+.nc .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nc h3{font-size:18px}
+.dt{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px}
+.dt b{color:var(--coral)}
+.morewrap{text-align:center;margin-top:22px}
+</style>
+<section class="band" id="news">
+  <div class="wrap">
+    <div class="sechead"><div><h2>News and photos</h2><p class="lede">Trainings, community outreach, conferences and field work, as they happen.</p></div></div>
+    <div class="nws" id="nlist"></div>
+    <div class="morewrap" id="nmore"></div>
+  </div>
+</section>
+
+<style>
+.pubs{border-top:2px solid var(--ink)}
+.pub{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:18px;align-items:start;padding:18px 0;border-bottom:1px solid var(--line)}
+.pub .yr{font:800 24px Archivo,sans-serif;color:var(--coral)}
+.pub h3{font-size:18px;margin-bottom:4px}
+.pub .by{font-size:15px;color:var(--mute)}
+.ty{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--lake2);margin-top:6px}
+@media(max-width:600px){.pub{grid-template-columns:56px minmax(0,1fr)}.pub .go{grid-column:2;justify-self:start}}
+</style>
+<section class="band" id="publications" style="background:var(--lake2)">
+  <div class="wrap">
+    <div class="sechead">
+      <div><h2>Publications and reports</h2><p class="lede">Peer-reviewed papers, evaluation reports and policy briefs from our work.</p></div>
+      <div class="chips" id="uf" role="group" aria-label="Filter publications"></div>
+    </div>
+    <div class="pubs" id="ulist"></div>
+  </div>
+</section>
+
+<style>
+.partner{background:var(--bg)}
+.car{background:var(--lake2)}
+.ugrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.u{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:22px}
+.u h3{font-size:19px;margin-bottom:8px}.u p{font-size:16px;color:var(--mute);margin:0}
+.close{margin-top:34px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--lake);color:#fff;border-radius:10px;padding:clamp(22px,3vw,34px)}
+.close h3{font-size:clamp(22px,3vw,30px)}
+@media(max-width:1000px){.ugrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ugrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="partner band" id="partner">
+  <div class="wrap">
+    <h2>Partner with PHRI</h2>
+    <p class="lede" style="margin-top:14px">We work best alongside others. Here is how different partners can work with us.</p>
+    <div class="ugrid">
+      <div class="u"><h3>Funders and donors</h3><p>Fund research and programmes with a clear results framework, honest reporting and evidence you can use.</p></div>
+      <div class="u"><h3>Government and councils</h3><p>Commission operational research, programme evaluations and policy analysis aligned to national plans.</p></div>
+      <div class="u"><h3>Universities and researchers</h3><p>Collaborate on studies, field sites and student supervision in the Lake Zone and beyond.</p></div>
+      <div class="u"><h3>Communities and NGOs</h3><p>Join outreach, training and advocacy, and help shape the questions we study.</p></div>
+    </div>
+    <div class="close">
+      <h3>Have a question that needs evidence?</h3>
+      <a class="btn b1" href="mailto:innovators.re@gmail.com?subject=Partnership%20with%20PHRI">Email innovators.re@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.car .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:start}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filters button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px "Source Sans 3",sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--lake);border-color:var(--lake);color:#fff}
+.filters button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.jobs{display:grid;gap:14px}
+.job{border:1px solid var(--line);border-left:6px solid var(--coral);border-radius:8px;padding:20px 22px;background:var(--card)}
+.job.closed{border-left-color:var(--line);opacity:.7}
+.job h3{font-size:21px;margin-bottom:8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--mute);margin-bottom:10px}
+.meta span{white-space:nowrap}
+.job p{font-size:16px;margin:0 0 12px}
+.jrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.b3{background:var(--lake);color:#fff}.b3:hover{background:#124d70}
+.dl2{font-weight:700;font-size:15px;color:var(--coral)}
+.empty{border:2px dashed var(--line);border-radius:10px;padding:28px;text-align:left}
+.empty h3{margin-bottom:8px}
+.how{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;margin-top:22px}
+.how h3{font-size:18px;margin-bottom:8px}.how ol{margin:0;padding-left:20px;font-size:16px}.how li{margin-bottom:6px}
+.warn{margin-top:16px;padding:14px 16px;border-radius:8px;background:#e5533d1a;font-size:15px}
+@media(max-width:860px){.car .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="car band" id="careers">
+  <div class="wrap">
+    <div>
+      <h2>Careers at PHRI</h2>
+      <p class="lede" style="margin-top:14px">Join a team that turns research into better health services across Tanzania. We advertise jobs, consultancies, internships and volunteer roles here.</p>
+      <div class="how">
+        <h3>How to apply</h3>
+        <ol>
+          <li>Read the full role description and check the deadline.</li>
+          <li>Email your CV and a one-page cover letter to <a href="mailto:innovators.re@gmail.com">innovators.re@gmail.com</a>.</li>
+          <li>Put the job reference and your name in the subject line.</li>
+          <li>Only shortlisted candidates will be contacted.</li>
+        </ol>
+      </div>
+      <p class="warn"><b>PHRI never asks for money</b> at any stage of recruitment. If anyone asks you to pay to apply or be hired, it is a scam. Please report it to us.</p>
+    </div>
+    <div>
+      <div class="filters" id="jf" role="group" aria-label="Filter roles"></div>
+      <div class="jobs" id="jobs" aria-live="polite"></div>
+      <p class="src">PHRI is an equal opportunity employer. We welcome applications from women, young professionals and people with disabilities, and we are committed to safeguarding children and vulnerable adults in all our work.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:#071d2b;color:#d9e8f0}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:28px}
+.foot h3{font-size:17px;color:#fff;margin-bottom:10px}
+.foot p{font-size:16px;margin:0 0 6px}
+.foot a{color:#fff;text-decoration-color:#f2b134;text-underline-offset:3px}
+.foot .big{font-family:Archivo,sans-serif;font-weight:800;font-size:24px;color:#fff;margin-bottom:10px}
+.base{border-top:1px solid #ffffff22;margin-top:34px;padding-top:18px;font-size:14px;color:#9fbccb}
+@media(max-width:860px){.foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="foot band" id="contact">
+  <div class="wrap">
+    <div><p class="big">Public Health Research Innovators</p><p>Research, delivery and learning for a healthier Tanzania. Headquartered in Mwanza, working nationwide.</p></div>
+    <div><h3>Email</h3><p><a href="mailto:innovators.re@gmail.com">innovators.re@gmail.com</a></p></div>
+    <div><h3>Phone</h3><p><a href="tel:+255682332024">+255 682 332 024</a></p></div>
+    <div><h3>Registration</h3><p>Registered NGO, United Republic of Tanzania</p><p>Ref. E62N · <a href="https://nis.jamii.go.tz">nis.jamii.go.tz</a></p></div>
+  </div>
+  <div class="wrap base">© <span id="yr">2026</span> Public Health Research Innovators (PHRI). Mwanza, Tanzania.</div>
+</footer>
+
+<script>
+{
+const P=(lon,lat)=>[(lon-29)*48+10,(-lat-0.6)*48+10];
+const path=pts=>'M'+pts.map(p=>P(p[0],p[1]).map(v=>v.toFixed(1)).join(',')).join('L')+'Z';
+const border=[[30.48,-1.06],[31.6,-1],[33.9,-1],[34.07,-1.05],[37.6,-3],[37.75,-3.6],[39.2,-4.68],[39.05,-5.2],[38.8,-6],[38.9,-6.5],[39.3,-6.85],[39.5,-7.2],[39.25,-7.8],[39.45,-8.5],[39.55,-9.1],[39.75,-10],[40.45,-10.47],[39.3,-11.1],[38.3,-11.3],[37.4,-11.7],[36.5,-11.7],[35.6,-11.55],[34.95,-11.55],[34.6,-11.1],[34.75,-10.3],[34.4,-9.6],[33.95,-9.5],[33.2,-9.5],[32.9,-9.4],[31.95,-9.05],[31.1,-8.6],[30.75,-8.2],[30.3,-7.1],[29.95,-6.2],[29.55,-5],[29.55,-4.45],[30.1,-4.1],[30.6,-3.6],[30.85,-3.15],[30.55,-2.6],[30.85,-2],[30.8,-1.55]];
+const victoria=[[31.6,-0.6],[34.0,-0.6],[34.1,-1.4],[33.5,-2.1],[33.0,-2.3],[32.9,-2.6],[32.4,-2.4],[31.9,-2.7],[31.6,-2.1],[31.8,-1.4]];
+const tang=[[29.3,-3.3],[29.6,-3.4],[29.75,-4.6],[30.1,-5.7],[30.6,-6.8],[30.9,-7.6],[31.1,-8.6],[30.75,-8.75],[30.35,-7.8],[29.6,-6.6],[29.3,-5.5]];
+const nyasa=[[34.0,-9.45],[34.45,-9.7],[34.72,-10.6],[34.85,-11.6],[34.7,-12.2],[34.4,-12.2],[34.3,-11.2],[34.05,-10.2]];
+const zones=[
+ {c:'#5fc4e8',n:'Schistosomiasis',p:[[32.9,-2.5],[33.8,-1.6],[31.8,-1.35],[33.4,-2.3],[32.2,-2.75]]},
+ {c:'#f2b134',n:'Lymphatic filariasis',p:[[39.1,-5.1],[39.25,-6.8],[39.6,-9.9],[40.15,-10.3],[38.9,-6.0],[39.35,-8.0]]},
+ {c:'#c792ea',n:'Trachoma',p:[[35.75,-6.17],[34.75,-4.82],[35.75,-4.2],[36.6,-5.4]]},
+ {c:'#7fd98b',n:'Onchocerciasis',p:[[38.6,-5.1],[36.7,-8.68],[33.65,-9.25],[35.6,-10.7],[37.6,-7.0]]}];
+const m=document.getElementById('map');
+if(m){
+ let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+ let dots='';for(let i=0;i<520;i++){const x=10+rnd()*560,y=10+rnd()*550;dots+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="1.6"/>`}
+ const lake=d=>`<path d="${path(d)}" fill="#2a7fa8" stroke="#5fc4e8" stroke-width="1.5"/>`;
+ const isl=(lon,lat,rx,ry)=>{const [x,y]=P(lon,lat);return `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#164d6e" stroke="#ffffff55"/>`};
+ const [hx,hy]=P(32.9,-2.52),[dx,dy]=P(39.28,-6.82),[ddx,ddy]=P(35.75,-6.17);
+ m.innerHTML=`<defs><clipPath id="tz"><path d="${path(border)}"/></clipPath><radialGradient id="glow"><stop offset="0" stop-color="#e5533d" stop-opacity=".55"/><stop offset="1" stop-color="#e5533d" stop-opacity="0"/></radialGradient></defs>
+ <path d="${path(border)}" transform="translate(6,8)" fill="#05263a"/>
+ <path d="${path(border)}" fill="#164d6e" stroke="#ffffff" stroke-opacity=".7" stroke-width="2" stroke-linejoin="round"/>
+ <g clip-path="url(#tz)" fill="#ffffff" opacity=".22">${dots}</g>
+ ${lake(victoria)}${lake(tang)}${lake(nyasa)}
+ ${isl(39.35,-6.1,7,13)}${isl(39.72,-5.15,5,10)}${isl(39.7,-7.85,4,7)}
+ ${zones.map(z=>z.p.map(([lo,la])=>{const [x,y]=P(lo,la);return `<circle cx="${x}" cy="${y}" r="17" fill="${z.c}" opacity=".28"/><circle cx="${x}" cy="${y}" r="6.5" fill="${z.c}" stroke="#0b3954" stroke-width="2"><title>${z.n}</title></circle>`}).join('')).join('')}
+ <circle cx="${hx}" cy="${hy}" r="44" fill="url(#glow)" class="pulse"/>
+ <circle cx="${hx}" cy="${hy}" r="11" fill="#e5533d" stroke="#fff" stroke-width="3"/>
+ <g font-family="Archivo,sans-serif" font-weight="800" paint-order="stroke" stroke="#0b3954" stroke-width="5" fill="#fff">
+  <text x="${hx+18}" y="${hy+36}" font-size="20">Mwanza HQ</text>
+  <text x="${dx-12}" y="${dy+6}" font-size="15" text-anchor="end" font-weight="600">Dar es Salaam</text>
+  <text x="${ddx}" y="${ddy+28}" font-size="15" text-anchor="middle" font-weight="600">Dodoma</text>
+  <text x="${P(32.6,-1.3)[0]}" y="${P(32.6,-1.3)[1]}" font-size="13" fill="#cfe9f5" font-weight="600" text-anchor="middle">Lake Victoria</text>
+ </g>
+ <circle cx="${dx}" cy="${dy}" r="4" fill="#fff"/><circle cx="${ddx}" cy="${ddy}" r="4" fill="#fff"/>`;
+}
+const pillars=[
+ {c:'#0b3954',t:'Generate evidence',o:[['Operational research','Study how health services and interventions perform in real Tanzanian settings, and why they succeed or stall.'],['Programme development and evaluation','Design programmes with clear theories of change and evaluate their reach, quality and impact.']]},
+ {c:'#e5533d',t:'Reach communities',o:[['Community outreach','Take prevention, screening and treatment information to households, schools and hard-to-reach areas.'],['Health communication and advocacy','Turn evidence into clear messages that change behaviour and raise the profile of neglected issues.']]},
+ {c:'#d89412',t:'Build capacity',o:[['Training and capacity building','Strengthen research, data and MEAL skills among health workers, councils and partner organisations.'],['Partnerships','Bring together government, academia, NGOs and communities around shared health priorities.']]},
+ {c:'#2a7fa8',t:'Shape policy and practice',o:[['Innovation','Test new tools, digital approaches and delivery models that make services cheaper, faster or fairer.'],['Policy analysis','Analyse policies and translate findings into practical options for decision-makers.']]}];
+const pg=document.getElementById('pgrid');
+if(pg){let k=0;pg.innerHTML=pillars.map((p,i)=>`<div class="pillar" style="--c:${p.c}"><span class="n">Pillar ${i+1}</span><h3>${p.t}</h3>${p.o.map(o=>`<div class="obj"><b>Objective ${++k}: ${o[0]}</b><p>${o[1]}</p></div>`).join('')}</div>`).join('')}
+const cy=document.getElementById('cycle');
+if(cy){
+ const st=[['Monitor','#0b3954'],['Evaluate','#2a7fa8'],['Account','#d89412'],['Learn','#e5533d']];
+ const R=140,C=200;let g='';
+ st.forEach((x,i)=>{const a0=-Math.PI/2+i*Math.PI/2+.12,a1=a0+Math.PI/2-.24;
+  const p=(a,r)=>[C+r*Math.cos(a),C+r*Math.sin(a)];const [x0,y0]=p(a0,R),[x1,y1]=p(a1,R);
+  g+=`<path d="M${x0},${y0} A${R},${R} 0 0 1 ${x1},${y1}" fill="none" stroke="${x[1]}" stroke-width="34" stroke-linecap="butt"/>`;
+  const [ax,ay]=p(a1+.02,R);const ang=(a1*180/Math.PI)+90;
+  g+=`<path d="M-14,-24 L14,0 L-14,24Z" fill="${x[1]}" transform="translate(${ax},${ay}) rotate(${ang-90})"/>`;
+  const [lx,ly]=p(a0+(a1-a0)/2,R+2);
+  g+=`<text x="${lx}" y="${ly+5}" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#fff">${x[0]}</text>`});
+ cy.innerHTML=g+`<circle cx="${C}" cy="${C}" r="88" fill="var(--card)" stroke="var(--line)"/><text x="${C}" y="${C-6}" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="34" fill="var(--ink)">MEAL</text><text x="${C}" y="${C+22}" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="15" fill="var(--mute)">evidence that steers</text>`;
+}
+/* CONTENT: projects, news, publications, jobs and key figures are loaded from the
+   files in the content/ folder. Edit them through the admin page at /admin/
+   (or by hand: each file holds {"items":[ ... ]}). */
+let jobs=[];
+const url=v=>{const s=String(v??'').trim();return /^(https?:\/\/|\/?images\/|\/?content\/|mailto:)/i.test(s)?s:''};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=new Date();today.setHours(0,0,0,0);
+const dd=s=>{const [a,b,c]=String(s).split('-').map(Number);return new Date(a,b-1,c)};
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const types=['All','Job','Consultancy','Internship','Volunteer'];
+let jt='All';
+const jf=document.getElementById('jf'),jl=document.getElementById('jobs');
+const renderJobs=()=>{
+ if(!jl)return;
+ const open=jobs.filter(j=>dd(j.deadline)>=today),shown=open.filter(j=>jt==='All'||j.type===jt);
+ jf.innerHTML=types.map(t=>{const n=t==='All'?open.length:open.filter(j=>j.type===t).length;return `<button type="button" data-t="${t}" aria-pressed="${t===jt}">${t} (${n})</button>`}).join('');
+ if(!shown.length){jl.innerHTML=`<div class="empty"><h3>${open.length?'No '+esc(jt.toLowerCase())+' roles open right now':'No open positions right now'}</h3><p style="margin:0">New opportunities are posted here first. If you would like to be considered for future research, MEAL or field roles, email your CV to <a href="mailto:innovators.re@gmail.com?subject=Expression%20of%20interest">innovators.re@gmail.com</a> with "Expression of interest" in the subject line.</p></div>`;return}
+ jl.innerHTML=shown.sort((a,b)=>dd(a.deadline)-dd(b.deadline)).map(j=>{const d=dd(j.deadline),days=Math.round((d-today)/864e5);
+  const subj=encodeURIComponent(`Application: ${j.ref} ${j.title}`);
+  return `<article class="job"><h3>${esc(j.title)}</h3><div class="meta"><span>${esc(j.type)}</span><span>${esc(j.location)}</span><span>Ref. ${esc(j.ref)}</span></div><p>${esc(j.summary)}</p><div class="jrow"><a class="btn b3" href="mailto:innovators.re@gmail.com?subject=${subj}">Apply by email</a>${url(j.file||j.link)?`<a href="${esc(url(j.file||j.link))}">Full description</a>`:''}<span class="dl2">Closes ${fmt(d)}${days<=7?` · ${days===0?'today':days+' day'+(days>1?'s':'')+' left'}`:''}</span></div></article>`}).join('');
+};
+if(jf)jf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;jt=b.dataset.t;renderJobs()});
+renderJobs();
+
+const load=n=>fetch(`content/${n}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>Array.isArray(d?.items)?d.items:null).catch(()=>null);
+const img=(src,alt)=>url(src)?`<div class="ph"><img src="${esc(url(src))}" alt="${esc(alt)}" loading="lazy"></div>`:'';
+const chips=(el,list,cur,count)=>{el.innerHTML=list.map(t=>`<button type="button" data-t="${esc(t)}" aria-pressed="${t===cur}">${esc(t)} (${count(t)})</button>`).join('')};
+const blank=(t,s)=>`<div class="blank"><b>${t}</b>${s}</div>`;
+const yr=s=>{const m=String(s??'').match(/\d{4}/);return m?+m[0]:0};
+
+/* key figures */
+load('figures').then(f=>{
+ const st=document.getElementById('stats'),sr=document.getElementById('statsrc');
+ if(!f||!f.length||!st)return;
+ st.innerHTML=f.slice(0,4).map(x=>`<div class="stat"><b>${esc(x.value)}</b><p>${esc(x.text)}</p><small>${esc(x.source)}</small></div>`).join('');
+ const links=f.filter(x=>url(x.link));
+ if(sr)sr.innerHTML=links.length?'Sources: '+links.map(x=>`<a href="${esc(url(x.link))}">${esc(x.source)}</a>`).join(' · '):'';
+});
+
+/* projects */
+let pr=[],pt='All';
+const pf=document.getElementById('pf'),pl=document.getElementById('plist');
+const renderP=()=>{
+ if(!pl)return;
+ const ty=['All','Ongoing','Completed'];
+ if(pr.length)chips(pf,ty,pt,t=>t==='All'?pr.length:pr.filter(p=>p.status===t).length);else pf.innerHTML='';
+ const sh=pr.filter(p=>pt==='All'||p.status===pt).sort((a,b)=>(a.status==='Ongoing'?0:1)-(b.status==='Ongoing'?0:1)||yr(b.years)-yr(a.years));
+ if(!sh.length){pl.innerHTML=blank(pr.length?'No '+esc(pt.toLowerCase())+' projects to show':'Project summaries coming soon','Summaries of our research and programmes, with funders and results, will be published here.');return}
+ pl.innerHTML=sh.map(p=>{const done=p.status==='Completed',s=url(p.image);
+  const tag=`<span class="st${done?' done':''}">${esc(p.status||'Ongoing')}</span>`;
+  const ph=s?`<div class="ph">${tag}<img src="${esc(s)}" alt="${esc(p.title)}" loading="lazy"></div>`:`<div class="ph none">${tag}</div>`;
+  return `<article class="pc">${ph}<div class="bd">
+  <div class="dt">${p.years?`<b>${esc(p.years)}</b>`:''}${p.location?`<span>${esc(p.location)}</span>`:''}</div>
+  <h3>${esc(p.title)}</h3>
+  ${p.funder?`<div class="dt">Funded by ${esc(p.funder)}${p.partners?' · with '+esc(p.partners):''}</div>`:''}
+  <p>${esc(p.summary)}</p>
+  ${p.results?`<p class="res">${esc(p.results)}</p>`:''}
+  ${url(p.file||p.link)?`<a class="lk" href="${esc(url(p.file||p.link))}">Read more</a>`:''}
+  </div></article>`}).join('');
+};
+if(pf)pf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pt=b.dataset.t;renderP()});
+
+/* news */
+let nw=[],nshow=6;
+const nl=document.getElementById('nlist'),nm=document.getElementById('nmore');
+const renderN=()=>{
+ if(!nl)return;
+ const s=[...nw].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ if(!s.length){nl.innerHTML=blank('First updates coming soon','Photos and short stories from our trainings, outreach days and field visits will appear here.');nm.innerHTML='';return}
+ nl.innerHTML=s.slice(0,nshow).map(n=>`<article class="nc">${img(n.image,n.image_caption||n.title)}<div class="bd"><div class="dt">${n.date?`<b>${esc(fmt(dd(n.date)))}</b>`:''}${n.category?`<span>${esc(n.category)}</span>`:''}</div><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>${url(n.link)?`<a class="lk" href="${esc(url(n.link))}">Read more</a>`:''}</div></article>`).join('');
+ nm.innerHTML=s.length>nshow?`<button type="button" class="more" id="nmb">Show more updates (${s.length-nshow})</button>`:'';
+};
+if(nm)nm.addEventListener('click',e=>{if(e.target.id==='nmb'){nshow+=6;renderN()}});
+
+/* publications */
+let pu=[],ut='All';
+const uf=document.getElementById('uf'),ul=document.getElementById('ulist');
+const renderU=()=>{
+ if(!ul)return;
+ const ty=['All',...new Set(pu.map(p=>p.type).filter(Boolean))];
+ if(pu.length>1)chips(uf,ty,ut,t=>t==='All'?pu.length:pu.filter(p=>p.type===t).length);else uf.innerHTML='';
+ const sh=pu.filter(p=>ut==='All'||p.type===ut).sort((a,b)=>yr(b.year)-yr(a.year));
+ if(!sh.length){ul.innerHTML='<div style="padding-top:18px">'+blank('Publications coming soon','Papers, evaluation reports and policy briefs will be listed here with links to read or download.')+'</div>';return}
+ ul.innerHTML=sh.map(p=>{const h=url(p.file||p.link);return `<div class="pub"><span class="yr">${esc(p.year)}</span><div><h3>${h?`<a href="${esc(h)}">${esc(p.title)}</a>`:esc(p.title)}</h3><div class="by">${esc(p.authors)}${p.venue?' · '+esc(p.venue):''}</div>${p.type?`<span class="ty">${esc(p.type)}</span>`:''}</div>${h?`<a class="btn b3 go" href="${esc(h)}">${p.file?'Download':'Read'}</a>`:''}</div>`}).join('');
+};
+if(uf)uf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ut=b.dataset.t;renderU()});
+
+renderP();renderN();renderU();
+load('projects').then(d=>{if(d){pr=d;renderP()}});
+load('news').then(d=>{if(d){nw=d;renderN()}});
+load('publications').then(d=>{if(d){pu=d;renderU()}});
+load('jobs').then(d=>{if(d){jobs=d;renderJobs()}});
+const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();
+}
+</script>
+<style>
+.pulse{animation:pl 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pl{0%,100%{transform:scale(.7);opacity:.6}50%{transform:scale(1.1);opacity:1}}
+</style>
+</body>
+</html>

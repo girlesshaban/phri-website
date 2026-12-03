@@ -1,0 +1,142 @@
+# PHRI website admin (Decap CMS) settings
+#
+# BEFORE FIRST USE: change "YOUR-GITHUB-USERNAME" below to the GitHub account
+# that holds the website files, e.g.  repo: phri-tz/phri-website
+#
+# Login is through GitHub, handled for free by Netlify (see README.md, step 5).
+backend:
+  name: github
+  repo: girlesshaban/phri-website
+  branch: main
+  commit_messages:
+    update: "Website update: {{collection}}"
+
+site_url: https://phri.netlify.app
+display_url: https://phri.netlify.app
+logo_url: ""
+
+# Uploaded photos and PDFs are saved here
+media_folder: "images/uploads"
+public_folder: "images/uploads"
+
+collections:
+
+  # ------------------------------------------------------------ PROJECTS
+  - name: projects
+    label: "Projects"
+    editor: { preview: false }
+    files:
+      - name: projects
+        label: "Projects (ongoing and completed)"
+        file: "content/projects.json"
+        fields:
+          - name: items
+            label: "Projects"
+            label_singular: "project"
+            widget: list
+            summary: "{{fields.status}} · {{fields.title}}"
+            fields:
+              - { name: title, label: "Project title", widget: string }
+              - { name: status, label: "Status", widget: select, options: ["Ongoing", "Completed"], default: "Ongoing" }
+              - { name: years, label: "Years", widget: string, hint: "e.g. 2025–2027 or 2026", required: false }
+              - { name: location, label: "Location", widget: string, hint: "Regions or districts, e.g. Mwanza and Geita", required: false }
+              - { name: funder, label: "Funder", widget: string, required: false }
+              - { name: partners, label: "Partners", widget: string, required: false }
+              - { name: summary, label: "Short summary (2–3 sentences)", widget: text }
+              - { name: results, label: "Key result", widget: text, required: false, hint: "One measurable result, with its number and source, e.g. '1,240 adults screened for hypertension; 18% referred (programme data, 2026)'" }
+              - { name: image, label: "Photo", widget: image, required: false, hint: "Landscape photo, under 500 KB. Only use photos where people gave consent." }
+              - { name: photo_consent, label: "Photo consent", widget: select, required: false, options: ["Consent recorded for identifiable people", "No identifiable people in photo"] }
+              - { name: file, label: "Report or brief (PDF)", widget: file, required: false }
+              - { name: link, label: "Or a web link for more information", widget: string, required: false }
+
+  # ------------------------------------------------------------ NEWS
+  - name: news
+    label: "News and photos"
+    editor: { preview: false }
+    files:
+      - name: news
+        label: "News and photo stories"
+        file: "content/news.json"
+        fields:
+          - name: items
+            label: "News items"
+            label_singular: "news item"
+            widget: list
+            summary: "{{fields.date}} · {{fields.title}}"
+            fields:
+              - { name: title, label: "Headline", widget: string }
+              - { name: date, label: "Date", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+              - { name: category, label: "Type", widget: select, options: ["Training", "Community outreach", "Research", "Conference", "Partnership", "Announcement"] }
+              - { name: summary, label: "Short story (2–4 sentences)", widget: text }
+              - { name: image, label: "Photo", widget: image, required: false, hint: "Under 500 KB. Prefer photos of activities over identifiable patients or children." }
+              - { name: image_caption, label: "Photo description (for blind readers and search engines)", widget: string, required: false }
+              - { name: photo_consent, label: "Photo consent", widget: select, required: false, options: ["Consent recorded for identifiable people", "No identifiable people in photo"] }
+              - { name: link, label: "Link for more (optional)", widget: string, required: false }
+
+  # ------------------------------------------------------------ PUBLICATIONS
+  - name: publications
+    label: "Publications"
+    editor: { preview: false }
+    files:
+      - name: publications
+        label: "Publications and reports"
+        file: "content/publications.json"
+        fields:
+          - name: items
+            label: "Publications"
+            label_singular: "publication"
+            widget: list
+            summary: "{{fields.year}} · {{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: authors, label: "Authors", widget: string, hint: "e.g. Surname A, Surname B, et al." }
+              - { name: year, label: "Year", widget: string }
+              - { name: type, label: "Type", widget: select, options: ["Journal article", "Evaluation report", "Baseline report", "Policy brief", "Conference presentation", "Learning brief"] }
+              - { name: venue, label: "Journal, conference or publisher", widget: string, required: false }
+              - { name: file, label: "PDF (if we can share it)", widget: file, required: false }
+              - { name: link, label: "Or link (e.g. DOI or journal page)", widget: string, required: false }
+
+  # ------------------------------------------------------------ CAREERS
+  - name: jobs
+    label: "Careers"
+    editor: { preview: false }
+    files:
+      - name: jobs
+        label: "Job adverts"
+        file: "content/jobs.json"
+        fields:
+          - name: items
+            label: "Open roles"
+            label_singular: "role"
+            widget: list
+            summary: "{{fields.ref}} · {{fields.title}} · closes {{fields.deadline}}"
+            fields:
+              - { name: ref, label: "Reference number", widget: string, hint: "e.g. PHRI/2027/01" }
+              - { name: title, label: "Job title", widget: string }
+              - { name: type, label: "Type", widget: select, options: ["Job", "Consultancy", "Internship", "Volunteer"] }
+              - { name: location, label: "Location", widget: string, default: "Mwanza" }
+              - { name: deadline, label: "Application deadline", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, hint: "The advert disappears automatically the day after this date." }
+              - { name: summary, label: "Short summary (2–3 sentences)", widget: text }
+              - { name: file, label: "Full job description (PDF)", widget: file, required: false }
+              - { name: link, label: "Or a link to the full description", widget: string, required: false }
+
+  # ------------------------------------------------------------ KEY FIGURES
+  - name: figures
+    label: "Key figures"
+    editor: { preview: false }
+    files:
+      - name: figures
+        label: "Disease burden figures (About section)"
+        file: "content/figures.json"
+        fields:
+          - name: items
+            label: "Figures (the first four are shown)"
+            label_singular: "figure"
+            widget: list
+            max: 4
+            summary: "{{fields.value}} · {{fields.source}}"
+            fields:
+              - { name: value, label: "Big number", widget: string, hint: "e.g. 39% or 2.9 million" }
+              - { name: text, label: "What it means (one sentence)", widget: text }
+              - { name: source, label: "Source and year", widget: string, hint: "Always give the year, e.g. National STEPS survey, 2023" }
+              - { name: link, label: "Link to the source", widget: string, required: false }
